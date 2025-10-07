@@ -1,0 +1,13 @@
+
+path: C:\Users\570444\source\repos\MAVEN\data
+train: images/train
+val: images/train
+
+# Classes
+names:
+  0: car
+  1: threewheel
+  2: bus
+  3: truck
+  4: motorbike
+  5: van
